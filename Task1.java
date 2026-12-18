@@ -1,4 +1,4 @@
-package com.example.demo2;
+package com.example.samor;
 
 import java.util.Map;
 import java.util.function.Function;
