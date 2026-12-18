@@ -1,4 +1,4 @@
-package com.example.demo2;
+package com.example.samor;
 
 import java.time.LocalDate;
 import java.util.List;
